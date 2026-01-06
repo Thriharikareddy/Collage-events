@@ -1,2 +1,22 @@
-# Collage-events
-Project developed using Lovable AI
+# College Event Management System
+
+This project is developed using **Lovable AI**.
+
+## Live Project Preview
+https://id-preview--9dbcc2d9-d00f-4d31-b1c5-669e875d85e4.lovable.app/?__lovable_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibTlMSnhwTjY5MlA5VXNkM292d1JWQ0cxQWY2MyIsInByb2plY3RfaWQiOiI5ZGJjYzJkOS1kMDBmLTRkMzEtYjFjNS02NjllODc1ZDg1ZTQiLCJub25jZSI6ImQ1ZWU3Y2NjNjE4YjFkYTBhZGM2ZDlhZTJkZDRiM2U1IiwiaXNzIjoibG92YWJsZS1hcGkiLCJzdWIiOiI5ZGJjYzJkOS1kMDBmLTRkMzEtYjFjNS02NjllODc1ZDg1ZTQiLCJhdWQiOlsibG92YWJsZS1hcHAiXSwiZXhwIjoxNzY4Mjk0NDI4LCJuYmYiOjE3Njc2ODk2MjgsImlhdCI6MTc2NzY4OTYyOH0.-Qpa15rC1mt8YZgoKtW2eqfjGmB4pSI_ndtDGDLDMrQ
+
+## Project Description
+The College Event Management System helps manage campus events digitally, including event creation, registration, and notifications.
+
+##  Features
+- Create and manage college events
+- Student registration
+- Event notifications
+- User-friendly interface
+
+##  Technology
+- AI-generated web application (Lovable AI)
+
+##  Note
+This project was created using Lovable AI.  
+Source code access is managed by the platform; this repository is for project overview and live demo sharing.
